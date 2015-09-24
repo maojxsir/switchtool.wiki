@@ -19,12 +19,12 @@ Others:
 
 Examples:
  1. Switch USB,period 1000ms,active time 500ms,another word duty cycles 0.5:
-      relay_k1 100 50
+    - relay_k1 100 50
  2. Switch k3,period 1000ms,active time 300ms,duty cycles 0.3:
-      relay_k3 100 30
+    - relay_k3 100 30
  3. At the same time switch k3 k4,period 1000ms,active time 500ms,duty cycles 0.5:
-      relay_k3 -s 100 50
+    - relay_k3 -s 100 50
  4. Specific multi pulses,"_-__--___---":
-      relay_k3 -m 3 100 50 200 100 300 150
+    - relay_k3 -m 3 100 50 200 100 300 150
  5. Two channles work at same time
-      relay_k3 -d 2000 100 k3 5000 100
+    - relay_k3 -d 2000 100 k3 5000 100
